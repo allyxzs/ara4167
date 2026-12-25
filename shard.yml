@@ -1,0 +1,10 @@
+name: ara4167
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Environmental Enrichment Caregiver — Daily-care assistant for pet environmental enrichment with a checklist, notes and warning signs (ARA 4167, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4167:
+    main: src/main.cr
